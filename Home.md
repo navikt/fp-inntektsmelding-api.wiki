@@ -2,7 +2,7 @@
 
 Her finner du informasjon om Nav sitt API for Foreldrepenger og svangerskapspenger. Her beskrives hvordan Lønns- og Personalsystemer (LPS), også kalt SluttbrukerSystem (SBS) kan koble seg til APIet.
 
-[Swagger doc for Api for Foreldrepenger og svangerskapspenger](https://foreldrepenger-inntektsmelding-api.ekstern.dev.nav.no/swagger/index.html#/)
+[Swagger dokumentasjon - Api for Foreldrepenger og svangerskapspenger](https://foreldrepenger-inntektsmelding-api.ekstern.dev.nav.no/swagger/index.html#/)
 
 [1. Forespørsel om inntektsmelding](https://github.com/navikt/fp-inntektsmelding-api/wiki/1.Forespørsel-om-inntektsmelding) beskriver hvordan forespørsler opprettes av Nav når en arbeidstaker søker om foreldrepenger eller svangerskapspenger, samt hvordan man henter og lytter på nye forespørsler via APIet eller Altinn Events.
 
