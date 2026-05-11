@@ -3,5 +3,6 @@ Dette dokumentet regulerer bruk av Navs API for foreldrepenger / svangerskapspen
 [Bruksvilkår.pdf](https://github.com/user-attachments/files/27592641/Bruksvilkar_NAV_API_FPSVP.pdf)
 
 NB! Husk å sende oss kontaktinformasjon
+
 Vi hadde satt pris på om alle leverandører som tar i bruk API’et til foreldrepenger / svangerskapspenger i test sender oss en epost på nav.familie.inntektsmelding@nav.no. Dette er fordi vi ønsker å vite hvilke leverandører som tar API’et i bruk.
 
