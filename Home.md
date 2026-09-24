@@ -6,7 +6,7 @@ Her finner du informasjon om Nav sitt API for Foreldrepenger og svangerskapspeng
 
 [2. Inntektsmeldingen](https://github.com/navikt/fp-inntektsmelding-api/wiki/2.-Inntektsmeldingen) gir en oversikt over selve inntektsmeldingen — hva den inneholder, hvordan den sendes inn og hentes ut via APIet.
 
-[3. Lønnsinntekter](https://github.com/navikt/fp-inntektsmelding-api/wiki/3.-Lønnsinntekter) viser hvilke inntektstyper fra A-ordningen som skal inngå i beregningsgrunnlaget for månedsinntekt etter Folketrygdloven § 8-28.
+[3. Lønnsinntekter](https://github.com/navikt/fp-inntektsmelding-api/wiki/3.-Lønnsinntekter) beskriver hvordan du henter inntekten som er rapportert til A-ordningen for en forespørsel, og viser hvilke inntektstyper fra A-ordningen som skal inngå i beregningsgrunnlaget for månedsinntekt etter Folketrygdloven § 8-28.
 
 [4. Autentisering og autorisering](https://github.com/navikt/fp-inntektsmelding-api/wiki/4.-Autentisering-og-autorisering) beskriver hvordan du registrerer systemet ditt i Altinn, oppretter systembruker og autentiserer deg mot APIet. Hvis du allerede har satt opp en bruker for å konsumere sykepenger sitt inntektsmelding API, vil mye av prosessen være identisk. Det som da er viktig å endre / legge til er scope for foreldrepenger inntektsmelding.
 
